@@ -154,7 +154,9 @@ export default function ThoughtForm({
           </div>
         </div>
         {!isSubmitting && !isSubmitted && (
-          <input className="btn-primary mt-5 cursor-pointer" type="submit" />
+          <button className="btn-primary mt-5 cursor-pointer" type="submit">
+            Submit
+          </button>
         )}
         {isSubmitting && (
           <button className="btn-primary mt-5 cursor-not-allowed" disabled>
